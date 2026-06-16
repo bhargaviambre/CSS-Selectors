@@ -1,0 +1,28 @@
+body{
+    background-color: chocolate;
+}
+
+.head{
+    color: darkblue;
+}
+#bglime{
+    background-color: lime;
+}
+.highlight{
+color: red;
+}
+#para{
+    color: green;
+}
+p{
+    color: white;
+}
+p span
+{
+    color: black;
+    font-size: x-large
+}
+a{
+    background-color: yellow;
+}
+
